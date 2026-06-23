@@ -245,6 +245,7 @@ def main():
         # 衝突してNoneになった要素をリストから削除
         bombs = [bomb for bomb in bombs if bomb is not None]
         beams = [beam for beam in beams if beam is not None]
+        beams = [beam for beam in beams if check_bound(beam.rct) == (True, True)] # 画面外のを削除する
 
         # 爆発経過時間が0より大きいものだけを残す
         explosions = [exp for exp in explosions if exp.life > 0]
