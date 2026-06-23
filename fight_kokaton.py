@@ -102,7 +102,7 @@ class Beam:
         引数 bird：ビームを放つこうかとん（Birdインスタンス）
         """
         self.vx, self.vy = bird.dire
-        self.img = pg.image.load(f"fig/beam.png")
+        self.img = pg.image.load("fig/beam.png")
         theta = math.atan2(-self.vy, self.vx)
         self.img = pg.transform.rotozoom(self.img, math.degrees(theta), 1.0)
         self.rct = self.img.get_rect()
