@@ -172,6 +172,8 @@ def main():
                     # ビームと爆弾の衝突判定
                     bomb = None  # 爆弾を消す
                     beam = None  # ビームを消す
+                    bird.change_img(6, screen)  # ビームを放ったこうかとん画像に切り替え
+                    pg.display.update()
 
         key_lst = pg.key.get_pressed()
         bird.update(key_lst, screen)
